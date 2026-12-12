@@ -18,8 +18,8 @@ I'm interested in building products of my own, working across design and develop
 
 ## 🌐 Find Me Around the Web
 
-- **Facebook:** [ahnafshahriarmuiz](https://www.facebook.com/ahnafshahriarmuiz)
-- **LinkedIn:** [ahnafshahriarmuiz](https://linkedin.com/in/ahnafshahariarmuiz)
+- **Website:** [ahnafshahriarmuiz.com](https://www.ahnafshahriarmuiz.com)
+- **LinkedIn:** [ahnafshahriarmuiz](https://www.linkedin.com/in/ahnafshahriarmuiz)
 - **X:** [@AhnafSMuiz](https://x.com/AhnafSMuiz)
 - **Product Hunt:** [ahnaf_shahriar_muiz](https://www.producthunt.com/@ahnaf_shahriar_muiz)
 - **Email:** [ahanafshahariarmuiz@gmail.com](mailto:ahanafshahariarmuiz@gmail.com)
