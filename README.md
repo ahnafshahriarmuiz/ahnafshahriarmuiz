@@ -8,11 +8,13 @@ I've been coding since 2020, continuously learning and building through hands-on
 
 ## 🚀 My Product
 
-I built **[Palettiq](https://www.palettiq.net)** because a palette can look great as five swatches and fall apart on an actual website.
+I built **[Palettiq](https://www.palettiq.net)** to solve a common problem: a color palette can look great as a set of five swatches, but not work as well in a real design, UI, or website.
 
-So you can browse palettes, preview them on website designs, and check the contrast before committing to one. If you find a combination you like, save it to a project.
+With Palettiq, users can explore color palettes based on what they're looking for and preview them in real website designs and UI layouts before choosing one.
 
-I designed and built the whole thing myself.
+The goal is to help people not just find colors they like, but also see how those colors actually work together in a design.
+
+I designed and built the whole platform myself.
 
 ## 🌐 Find Me Around the Web
 
