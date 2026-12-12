@@ -16,14 +16,6 @@ The goal is to help people not just find colors they like, but also see how thos
 
 I designed and built the whole platform myself.
 
-## 🌐 Find Me Around the Web
-
-- **Website:** [ahnafshahriarmuiz.com](https://www.ahnafshahriarmuiz.com)
-- **LinkedIn:** [ahnafshahriarmuiz](https://www.linkedin.com/in/ahnafshahriarmuiz)
-- **X:** [@AhnafSMuiz](https://x.com/AhnafSMuiz)
-- **Product Hunt:** [ahnaf_shahriar_muiz](https://www.producthunt.com/@ahnaf_shahriar_muiz)
-- **Email:** [ahanafshahariarmuiz@gmail.com](mailto:ahanafshahariarmuiz@gmail.com)
-
 ---
 
 ## 💻 Tech Stack
