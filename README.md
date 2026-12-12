@@ -6,15 +6,13 @@ My work involves building web applications, designing user interfaces, developin
 
 I've been coding since 2020, continuously learning and building through hands-on projects. I enjoy working across different parts of the development process, exploring solutions to technical problems, and creating products that are practical, well-designed, and easy to use.
 
-## 🚀 What I'm Building
+## 🚀 My Product
 
-Currently, I'm focused on **[Palettiq](https://www.palettiq.net)** — an independent product I've spent around 7–8 months designing, developing, and bringing to life.
+I built **[Palettiq](https://www.palettiq.net)** because a palette can look great as five swatches and fall apart on an actual website.
 
-Palettiq is a platform for exploring color palettes and visualizing them in real website interfaces. It helps designers and developers discover color combinations, explore different styles, and see how colors work in practical UI designs.
+So you can browse palettes, preview them on website designs, and check the contrast before committing to one. If you find a combination you like, save it to a project.
 
-Building Palettiq has given me the opportunity to work on an entire product independently — from shaping the initial idea and designing the experience to developing, launching, and improving the platform.
-
-I'm interested in building products of my own, working across design and development, and turning thoughtful ideas into useful software.
+I designed and built the whole thing myself.
 
 ## 🌐 Find Me Around the Web
 
