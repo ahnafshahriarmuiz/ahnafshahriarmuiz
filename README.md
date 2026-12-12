@@ -16,8 +16,6 @@ The goal is to help people not just find colors they like, but also see how thos
 
 I designed and built the whole platform myself.
 
----
-
 ## 💻 Tech Stack
 
 **Frontend**
@@ -55,8 +53,6 @@ I designed and built the whole platform myself.
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
----
-
 ## 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=ahanafshahariarmuiz&theme=react&hide_border=false&include_all_commits=false&count_private=false)
@@ -64,7 +60,5 @@ I designed and built the whole platform myself.
 ![](https://streak-stats.demolab.com/?user=ahanafshariarmuiz&theme=react&hide_border=false)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ahanafshahariarmuiz&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
 
 ![](https://komarev.com/ghpvc/?username=ahanafshahariarmuiz&color=blue&style=flat)
