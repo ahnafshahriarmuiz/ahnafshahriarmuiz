@@ -1,36 +1,20 @@
 # Hey, I'm Ahnaf Shahriar Muiz 👋
 
-I'm a self-taught developer and designer from Bangladesh. I enjoy building websites, designing user interfaces, developing mobile apps, and turning ideas into working software products.
+I'm a developer and UI/UX designer from Bangladesh, working across web development, interface design, mobile applications, and software product development.
 
-I've been coding since 2020, learning new things, building projects, and improving my skills along the way. I enjoy understanding how things work, solving problems, and paying attention to the small details that make a product useful and easy to use.
+My work involves building web applications, designing user interfaces, developing mobile experiences, and turning ideas into complete software products. I care about both how a product works and how people interact with it — from the underlying functionality to the details of its interface.
 
-## What I Do
-
-### Web Development
-
-Building and maintaining web applications, from user interfaces to the backend systems that power them.
-
-### User Interface Design
-
-Designing clean, easy-to-use interfaces with a focus on layout, typography, usability, and visual details.
-
-### Mobile App Development
-
-Building mobile applications with practical features and smooth, consistent user experiences.
-
-### Software & Product Development
-
-Turning ideas into working software products, from planning and design to development, launch, and continuous improvement.
+I've been coding since 2020, continuously learning and building through hands-on projects. I enjoy working across different parts of the development process, exploring solutions to technical problems, and creating products that are practical, well-designed, and easy to use.
 
 ## 🚀 What I'm Building
 
-My main focus right now is **[Palettiq](https://www.palettiq.net)**, a product I've spent around 7–8 months designing, building, and launching.
+Currently, I'm focused on **[Palettiq](https://www.palettiq.net)** — an independent product I've spent around 7–8 months designing, developing, and bringing to life.
 
-Palettiq is a platform for exploring color palettes and visualizing them in real website interfaces. It helps designers and developers discover color combinations, explore different styles, and see how palettes work in actual UI designs.
+Palettiq is a platform for exploring color palettes and visualizing them in real website interfaces. It helps designers and developers discover color combinations, explore different styles, and see how colors work in practical UI designs.
 
-Building Palettiq has given me hands-on experience with the entire product development process, from the first idea to a live product. It's also pushed me to learn more about product design, development, and creating something people can actually use.
+Building Palettiq has given me the opportunity to work on an entire product independently — from shaping the initial idea and designing the experience to developing, launching, and improving the platform.
 
-My goal is to keep building useful products independently, learn through real projects, and create things that genuinely help people.
+I'm interested in building products of my own, working across design and development, and turning thoughtful ideas into useful software.
 
 ## 🌐 Find Me Around the Web
 
