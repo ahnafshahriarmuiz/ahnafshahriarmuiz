@@ -16,7 +16,7 @@ The goal is to help people not just find colors they like, but also see how thos
 
 I designed and built the whole platform myself.
 
-## 💻 My Tech Stack
+## 💻 Tech Stack
 
 **Frontend**
 
