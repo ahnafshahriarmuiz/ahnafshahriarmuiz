@@ -6,7 +6,7 @@ My work involves building web applications, designing user interfaces, developin
 
 I've been coding since 2020, continuously learning and building through hands-on projects. I enjoy working across different parts of the development process, exploring solutions to technical problems, and creating products that are practical, well-designed, and easy to use.
 
-## 🚀 My Product
+## 🚀 Products
 
 I built **[Palettiq](https://www.palettiq.net)** to solve a common problem: a color palette can look great as a set of five swatches, but not work as well in a real design, UI, or website.
 
